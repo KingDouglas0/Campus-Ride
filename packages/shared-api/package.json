@@ -1,0 +1,21 @@
+{
+  "name": "@campus-ride/api",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./src/supabase/client.ts",
+  "exports": {
+    "./supabase/client": "./src/supabase/client.ts",
+    "./supabase/server": "./src/supabase/server.ts",
+    "./supabase/middleware": "./src/supabase/middleware.ts",
+    "./paystack": "./src/paystack.ts",
+    "./hooks/useAuth": "./src/hooks/useAuth.ts",
+    "./hooks/useApi": "./src/hooks/useApi.ts",
+    "./hooks/useBooking": "./src/hooks/useBooking.ts"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.5.1",
+    "@supabase/supabase-js": "^2.45.4",
+    "next": "15.0.0",
+    "@tanstack/react-query": "^5.59.0"
+  }
+}

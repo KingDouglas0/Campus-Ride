@@ -1,0 +1,28 @@
+{
+  "name": "campus-ride",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:student": "npm run dev --workspace=@campus-ride/student-app",
+    "dev:driver": "npm run dev --workspace=@campus-ride/driver-app",
+    "dev:admin": "npm run dev --workspace=@campus-ride/admin-app",
+    "build:student": "npm run build --workspace=@campus-ride/student-app",
+    "build:driver": "npm run build --workspace=@campus-ride/driver-app",
+    "build:admin": "npm run build --workspace=@campus-ride/admin-app",
+    "build:all": "npm run build:student && npm run build:driver && npm run build:admin",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.4.2",
+    "@types/node": "^22.7.4",
+    "@vitejs/plugin-react": "^4.2.1",
+    "jsdom": "^24.0.0",
+    "vitest": "^2.1.3"
+  }
+}

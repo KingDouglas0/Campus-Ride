@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+
+body {
+  @apply bg-white text-neutral-900 antialiased;
+}
+
+::selection { background-color: rgba(37, 99, 235, 0.2); }
+
+.text-gradient {
+  background: linear-gradient(135deg, #1d4ed8, #2563eb 45%, #60a5fa);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.scrollbar-none::-webkit-scrollbar { display: none; }

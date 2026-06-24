@@ -1,0 +1,18 @@
+{
+  "name": "@campus-ride/utils",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./src/utils.ts",
+  "types": "./src/utils.ts",
+  "exports": {
+    ".": "./src/utils.ts",
+    "./validations": "./src/validations.ts",
+    "./logging": "./src/logging/index.ts"
+  },
+  "dependencies": {
+    "@campus-ride/constants": "*",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.5.3",
+    "zod": "^3.23.8"
+  }
+}
